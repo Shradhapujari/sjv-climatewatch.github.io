@@ -2,7 +2,7 @@
 
 > A community climate intelligence dashboard for San Joaquin Valley, California — combining live environmental data, air quality monitoring, and community survey tools into one interactive platform.
 
-**Live Demo:** [shradha-pujari.github.io/sjv-climate-watch](https://shradha-pujari.github.io/sjv-climate-watch)  
+**Live Demo:** https://shradhapujari.github.io/sjv-climatewatch.github.io/
 **Built by:** Shradha Pujari · MS Computer Science · University of the Pacific
 
 ---
@@ -49,14 +49,6 @@ sjv-climate-watch/
 ## 🚀 Run Locally
 
 No setup needed — just open `index.html` in your browser. All dependencies load from CDN.
-
----
-
-## 👩‍💻 Author
-
-**Shradha Devendra Pujari**  
-MS Computer Science · University of the Pacific · Stockton, CA  
-s_pujari@u.pacific.edu · [LinkedIn](https://linkedin.com/in/shradha-pujari-98900)
 
 ---
 
